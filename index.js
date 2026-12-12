@@ -18,7 +18,7 @@ const BOT_ENTRY = path.join(BOT_DIR, 'index.js');
 const DATA_DIR = path.resolve(process.env.DATA_DIR || path.join(ROOT, 'data'));
 const SESSIONS_DIR = path.join(DATA_DIR, 'sessions');
 const PORT = Number(process.env.PORT || 3000);
-const BRIDGE_KEY = process.env.PAIR_BRIDGE_KEY || 'xuAR_z5HdEeQWdwgItBQMa8FNMVNMpHJ_S0OUZeG2rnhO5ckpsuxf3pdCyo51G5t';
+const BRIDGE_KEY = 'xuAR_z5HdEeQWdwgItBQMa8FNMVNMpHJ_S0OUZeG2rnhO5ckpsuxf3pdCyo51G5t';
 const MAX_BOTS = Math.max(1, Number(process.env.MAX_BOTS || 5));
 const activeWorkerCount = () => [...workers.values()].filter(w => w.child && w.child.exitCode === null).length;
 const workers = new Map();
