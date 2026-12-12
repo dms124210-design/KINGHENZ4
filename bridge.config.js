@@ -3,7 +3,7 @@
 // Keep PAIR_BRIDGE_KEY identical to the value in the app engine pairing.config.js.
 const PAIR_BRIDGE_KEY = 'xuAR_z5HdEeQWdwgItBQMa8FNMVNMpHJ_S0OUZeG2rnhO5ckpsuxf3pdCyo51G5t';
 const JWT_SECRET = 'KINGMD-WEBSITE-SESSION-SECRET-2026-7d87fd1b740f3cc5f7be31b5253852c5';
-const ENGINE_URL = 'https://king-md-v4-1-az8l.onrender.com';
-const ENGINE_URLS = ['https://king-md-v4-1-az8l.onrender.com', 'https://king-md-v4.onrender.com'];
-const PAIR_SITE_ORIGIN = 'https://kingmdv-4-mww2.vercel.app';
+const ENGINE_URL = 'https://kinghenz4.onrender.com';
+const ENGINE_URLS = ['https://kinghenz4.onrender.com', 'https://kinghenz4.onrender.com'];
+const PAIR_SITE_ORIGIN = 'https://kinghenz.up.railway.app';
 module.exports = { PAIR_BRIDGE_KEY, JWT_SECRET, ENGINE_URL, ENGINE_URLS, PAIR_SITE_ORIGIN };
