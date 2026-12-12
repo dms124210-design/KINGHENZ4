@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: king-md-v4-bot-server
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    disk:
+      name: king-md-sessions
+      mountPath: /var/data
+      sizeGB: 2
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: DATA_DIR
+        value: /var/data
+      - key: MAX_BOTS
+        value: 5
+      - key: PAIR_BRIDGE_KEY
+        sync: false
